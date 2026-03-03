@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Thumb to Middle - linkedin",
+  "version": "1.0",
+  "description": "👍 to  🖕🏿",
+  "content_scripts": [
+    {
+      "matches": ["https://www.linkedin.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": []
+}
